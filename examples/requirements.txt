@@ -1,0 +1,13 @@
+# Mix of fresh, stale, and potentially abandoned packages
+requests==2.31.0
+flask==3.0.0
+click==8.1.7
+pydantic==2.5.2
+numpy==1.26.2
+setuptools==69.0.0
+pylint==3.0.3
+# Older / less active
+docopt==0.6.2
+nose==1.3.7
+# This shouldn't exist
+nonexistent-package-xyz-test==1.0.0
